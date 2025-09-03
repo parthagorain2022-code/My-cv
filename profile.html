@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Partha Gorain | Web Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #00d4ff;
+      --secondary: #6c63ff;
+      --bg-dark: #0d1b2a;
+      --bg-card: rgba(255, 255, 255, 0.08);
+      --text-light: #e0e1dd;
+      --text-dim: #8d99ae;
+    }
+
+    * {margin:0; padding:0; box-sizing:border-box; font-family:'Poppins',sans-serif;}
+    body {background:var(--bg-dark); color:var(--text-light); scroll-behavior:smooth;}
+
+    /* Header */
+    header {
+      background: rgba(0,0,0,0.4);
+      backdrop-filter: blur(10px);
+      position:fixed; top:0; left:0; right:0; z-index:1000;
+      padding:1rem 2rem; display:flex; justify-content:center; align-items:center;
+    }
+    header .logo {
+      color:var(--primary);
+      font-size:1.8rem;
+      font-weight:700;
+    }
+
+    /* Hero */
+    .hero {
+      min-height:100vh; display:flex; flex-direction:column; justify-content:center;
+      align-items:center; text-align:center; padding:2rem;
+      background:linear-gradient(135deg,rgba(0,212,255,0.1),rgba(108,99,255,0.1));
+    }
+    .hero img {
+      width:180px; height:180px; border-radius:50%; border:4px solid var(--primary);
+      margin-bottom:1rem; object-fit:cover; box-shadow:0 0 20px var(--primary);
+    }
+    .hero h1 {font-size:2.5rem; color:var(--primary);}
+    .hero h2 {color:var(--secondary); margin:0.5rem 0;}
+    .hero p {max-width:600px; color:var(--text-dim); margin-top:1rem;}
+
+    /* Section wrapper */
+    section {padding:5rem 2rem; max-width:1100px; margin:auto;}
+    section h2 {
+      font-size:2rem; text-align:center; margin-bottom:2.5rem;
+      color:var(--primary); position:relative;
+    }
+    section h2::after {
+      content:""; display:block; width:60px; height:3px; background:var(--secondary);
+      margin:0.5rem auto; border-radius:2px;
+    }
+
+    /* Glass cards */
+    .card {
+      background:var(--bg-card); border-radius:12px; padding:1.5rem;
+      box-shadow:0 8px 20px rgba(0,0,0,0.4); transition:transform 0.3s;
+    }
+    .card:hover {transform:translateY(-8px);}
+
+    /* Skills */
+    .skills ul {
+      display:grid; grid-template-columns:repeat(auto-fit,minmax(120px,1fr)); gap:15px;
+      list-style:none;
+      padding:0;
+    }
+    .skills li {
+      background:var(--bg-card); border-radius:8px; padding:0.8rem;
+      text-align:center; color:var(--text-light); font-weight:500;
+      box-shadow:0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    /* Experience */
+    .experience .job {margin-bottom:1.5rem;}
+    .job h3 {color:var(--secondary);}
+    .job span {font-size:0.9rem; color:var(--text-dim);}
+    .job ul {margin-top:0.8rem; list-style:none; padding:0;}
+    .job ul li {margin-bottom:0.5rem; color:var(--text-light);}
+
+    /* Projects */
+    .projects ul {
+      display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px; list-style:none; padding:0;
+    }
+    .projects li {
+      background:linear-gradient(135deg,var(--secondary),var(--primary));
+      padding:1.5rem; border-radius:12px; text-align:center;
+      color:#fff; font-weight:600; transition:transform 0.3s;
+    }
+    .projects li:hover {transform:scale(1.05);}
+
+    /* Contact */
+    .contact ul {text-align:center; line-height:2; list-style:none; padding:0;}
+    .contact li {font-size:1.1rem; color:var(--text-light);}
+    .contact a {color:var(--primary); font-weight:600;}
+
+    /* Footer */
+    footer {text-align:center; padding:1rem; background:rgba(0,0,0,0.6); color:var(--text-dim);}
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h2 class="logo">Partha Gorain</h2>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <img src="https://media.licdn.com/dms/image/v2/C4D03AQFq98vLyaLsTw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1659375518703?e=1759968000&v=beta&t=JVxklBMrvg3JCrleNzD0HRNdEhrXqGuKxUROjYasz4U" alt="Partha Gorain">
+    <h1>Partha Gorain</h1>
+    <h2>Web Developer</h2>
+    <p>Crafting responsive, modern, and user-friendly websites. Skilled in WordPress, frontend & backend development with 3+ years of hands-on experience.</p>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>I collaborate with clients to develop websites that truly represent their values and goals. With expertise in WordPress and modern web technologies, I deliver high-quality solutions tailored to client needs.</p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML</li><li>CSS</li><li>Bootstrap</li><li>JavaScript</li>
+      <li>WordPress</li><li>Thrive Builder</li><li>Elementor</li>
+      <li>ACF</li><li>Theme Building</li><li>MySQL</li>
+    </ul>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="experience">
+    <h2>Experience</h2>
+    <div class="card job">
+      <h3>WordPress Developer - Task Venturers Pvt Ltd</h3>
+      <span>Jun 2024 - Present</span>
+      <ul><li>Specialized in Front-End & Back-End development</li><li>Developed 25+ live projects</li></ul>
+    </div>
+    <div class="card job">
+      <h3>WordPress Developer - Iwebcode Design</h3>
+      <span>May 2023 - May 2024</span>
+      <ul><li>Developed & launched 20+ projects</li><li>Collaborated with teams for client-focused solutions</li></ul>
+    </div>
+    <div class="card job">
+      <h3>Web Designer - Mentogram Pte Ltd</h3>
+      <span>Jun 2022 - May 2023</span>
+      <ul><li>Customized websites for clients</li><li>Proficient in Elementor, Divi & plugin customization</li></ul>
+    </div>
+    <div class="card job">
+      <h3>Intern - Mentogram Pte Ltd</h3>
+      <span>Jul 2021 - Jun 2022</span>
+      <ul><li>Front-end design using HTML, CSS, Bootstrap, JS</li></ul>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <ul>
+      <li>Tokendynamics</li>
+      <li>Stari</li>
+      <li>Tychetribe</li>
+      <li>New Development</li>
+      <li>Handloom</li>
+      <li>Launchpilot</li>
+      <li>Task Venturers</li>
+      <li>Honda</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <ul>
+      <li>📞 +91 9382575355</li>
+      <li>📧 parthagorain2022@gmail.com</li>
+      <li>📍 Chapuri, Anara, Purulia, WB, India</li>
+      <li><a href="#">LinkedIn</a> | <a href="#">Project Links</a></li>
+    </ul>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Partha Gorain | Web Developer</p>
+  </footer>
+
+</body>
+</html>
